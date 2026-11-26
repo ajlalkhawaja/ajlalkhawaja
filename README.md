@@ -1,3 +1,5 @@
+[![Ajlal Haider Khawaja — AI full-stack portfolio](./portfolio-hero.svg)](https://ajlalhaiderkhawaja.com/)
+
 # Hi, I’m Ajlal Haider Khawaja
 
 I’m a software developer in Abu Dhabi with 8+ years building enterprise web applications. My work has ranged from bilingual patient workflows on Surface tablets to interactive floor plans for facilities teams. I’m pursuing AI full-stack engineering roles.
